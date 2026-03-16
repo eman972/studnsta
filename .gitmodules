@@ -1,0 +1,8 @@
+[submodule "backend"]
+	path = backend
+	url = https://github.com/eman972/studnsta-backend.git
+	branch = main
+[submodule "frontend"]
+    path = frontend
+	url = https://github.com/eman972/studnsta-frontend.git
+	branch = main
